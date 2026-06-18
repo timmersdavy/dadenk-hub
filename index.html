@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DaDenk — Hub</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #080808;
+      --gold: #C8972A;
+      --white: #FFFFFF;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--white);
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    header h1 {
+      font-size: clamp(2.5rem, 8vw, 5rem);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      color: var(--gold);
+    }
+
+    header p {
+      margin-top: 0.5rem;
+      font-size: 1rem;
+      color: rgba(255,255,255,0.45);
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1rem;
+      width: 100%;
+      max-width: 900px;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      padding: 1.25rem 1.5rem;
+      border: 1px solid rgba(200, 151, 42, 0.3);
+      border-radius: 6px;
+      color: var(--white);
+      text-decoration: none;
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    .card:hover {
+      background: rgba(200, 151, 42, 0.08);
+      border-color: var(--gold);
+    }
+
+    .card-icon {
+      font-size: 1.6rem;
+      line-height: 1;
+    }
+
+    .card-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--gold);
+    }
+
+    .card-desc {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.4);
+    }
+
+    footer {
+      margin-top: 4rem;
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.2);
+      letter-spacing: 0.05em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>DaDenk</h1>
+    <p>Vlaamse humor voor jong en oud</p>
+  </header>
+
+  <nav class="cards">
+    <a class="card" href="https://belgie-vliegtv2.netlify.app" target="_blank" rel="noopener">
+      <span class="card-icon">✈️</span>
+      <span class="card-title">België Vliegt</span>
+      <span class="card-desc">Live vluchtradar boven België — militaire & civiele vluchten</span>
+    </a>
+    <a class="card" href="https://luchtballon-tracker-belgie.netlify.app" target="_blank" rel="noopener">
+      <span class="card-icon">🎈</span>
+      <span class="card-title">Luchtballon Tracker</span>
+      <span class="card-desc">Volg luchtballonnen live boven België</span>
+    </a>
+    <a class="card" href="https://sterrenhemelkwaadmechelen.netlify.app" target="_blank" rel="noopener">
+      <span class="card-icon">🌌</span>
+      <span class="card-title">Sterrenhemel Kwaadmechelen</span>
+      <span class="card-desc">Nachtelijke sterrenhemel boven Kwaadmechelen</span>
+    </a>
+    <a class="card" href="https://club-brugge-kampioenen.netlify.app" target="_blank" rel="noopener">
+      <span class="card-icon">🏆</span>
+      <span class="card-title">Club Brugge Kampioenen</span>
+      <span class="card-desc">Ode aan de kampioenen van Club Brugge</span>
+    </a>
+    <a class="card" href="https://ufo-tracker-belgie2.netlify.app" target="_blank" rel="noopener">
+      <span class="card-icon">🛸</span>
+      <span class="card-title">UFO Tracker België</span>
+      <span class="card-desc">X-Files stijl — UAP incidenten en meldingen boven België</span>
+    </a>
+  </nav>
+
+  <footer>© DaDenk — Vlaanderen denkt na. Soms.</footer>
+
+</body>
+</html>
